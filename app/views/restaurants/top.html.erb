@@ -1,0 +1,11 @@
+Here's the list of the top Restaurants in our book 
+
+<% @restaurants.each do |restaurant| %>
+<ul>
+    <li><%= restaurant.name %> </li>
+    <li> <%= restaurant.address %> </li>
+    <li><%= link_to "Cliquez ici", restaurant_path(restaurant) %></li>
+    <li><%= link_to "Chef Name", chef_restaurant_path(restaurant) %></li>
+</ul>
+<% end %>
+

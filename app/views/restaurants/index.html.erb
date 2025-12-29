@@ -1,0 +1,16 @@
+<p> Hello </p>
+
+
+<% @restaurants.each do |restaurant| %>
+<ul>
+    <li><%= restaurant.name %> </li>
+    <li> <%= restaurant.address %> </li>
+    <li><%= link_to "Cliquez ici", restaurant_path(restaurant) %></li>
+</ul>
+<% end %>
+
+<p>
+
+<%= link_to "Add restaurant", new_restaurant_path, class: "btn btn-success" %>
+
+</p>
